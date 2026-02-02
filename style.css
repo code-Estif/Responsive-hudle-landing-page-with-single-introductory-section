@@ -11,7 +11,7 @@ body {
     line-height: 1.6;
     color: white;
     background: linear-gradient(135deg, hsl(257, 40%, 49%) 0%, hsl(257, 40%, 49%) 100%);
-    min-height: 100vh;
+    height: 100vh;
     position: relative;
 }
 
@@ -86,7 +86,7 @@ body::before {
 .hero {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 0;
     align-items: center;
     text-align: center;
 }
@@ -113,7 +113,7 @@ body::before {
 
 .hero-content {
     flex: 1;
-    max-width: 500px;
+    max-width: 600px;
 }
 
 .hero-title {
